@@ -1,0 +1,32 @@
+media:
+  input: media
+  output: /hossam-accounting/media
+content:
+  - name: website
+    label: إدارة الموقع
+    type: file
+    path: content.json
+    fields:
+      - {name: name, label: اسم المكتب, type: string}
+      - {name: role, label: الصفة المهنية, type: string}
+      - {name: address, label: العنوان, type: string}
+      - {name: phone, label: رقم الهاتف وواتساب, type: string}
+      - {name: intro, label: مقدمة الموقع, type: text}
+      - {name: about, label: عن المكتب, type: text}
+      - name: services
+        label: الخدمات
+        type: object
+        list: true
+        fields:
+          - {name: title, label: اسم الخدمة, type: string}
+          - {name: description, label: وصف الخدمة, type: text}
+      - name: articles
+        label: المقالات والأخبار
+        type: object
+        list: true
+        fields:
+          - {name: title, label: عنوان المقال, type: string}
+          - {name: date, label: التاريخ, type: string}
+          - {name: image, label: صورة المقال, type: image}
+          - {name: summary, label: نبذة مختصرة, type: text}
+          - {name: body, label: نص المقال, type: text}
